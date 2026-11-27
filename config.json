@@ -20,14 +20,14 @@
     "ignoreCommand": []
   },
   "adminBot": [
-    "100077613090585",
+    "61596741490919",
     "100087625774227",
     "61584035788710"
   ],
   "whiteListMode": {
     "enable": false,
     "whiteListIds": ["61557290571000",
-"100077613090585",
+"61596741490919",
       ""
     ],
     "notes": "if you enable this feature, only the ids in the whiteListIds list can use the bot"
